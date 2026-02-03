@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Dermashine Salon</title>
+    <meta name="description"
+        content="Get in touch with Dermashine Salon in Kandivali West. Find our location, phone number, and opening hours here.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .contact-info-card {
+            background: #fff;
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            height: 100%;
+        }
+
+        .contact-icon {
+            font-size: 40px;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 450px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Derma<span>shine</span></a>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="appointment.html" class="btn">Book Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-header"
+            style="background-color: var(--accent-color); padding: 60px 0; text-align: center;">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>We'd love to hear from you</p>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <div class="container">
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 60px;">
+                    <!-- Address -->
+                    <div class="contact-info-card">
+                        <i class="fas fa-map-marker-alt contact-icon"></i>
+                        <h3>Our Location</h3>
+                        <p>Rowhouse 8/72, Ground Floor,<br>Near Petrol Pump, Mahavir Nagar,<br>Kandivali West, Mumbai
+                            400067</p>
+                    </div>
+                    <!-- Phone -->
+                    <div class="contact-info-card">
+                        <i class="fas fa-phone-alt contact-icon"></i>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+919029891500" style="font-weight: bold;">+91 90298 91500</a></p>
+                        <p>Call or WhatsApp for appointments</p>
+                    </div>
+                    <!-- Timings -->
+                    <div class="contact-info-card">
+                        <i class="fas fa-clock contact-icon"></i>
+                        <h3>Opening Hours</h3>
+                        <p>Monday: Closed</p>
+                        <p>Tuesday - Sunday:<br>10:45 AM - 7:00 PM</p>
+                    </div>
+                </div>
+
+                <!-- Google Map -->
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.434771960237!2d72.83359657497985!3d19.22650048200684!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b137357d6b83%3A0xe7a01c37b78a9c2!2sDermashine%20Salon!5e0!3m2!1sen!2sin!4v1706981234567!5m2!1sen!2sin"
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- WhatsApp Float & Footer (Same) -->
+    <a href="https://wa.me/919029891500" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <h2>Derma<span>shine</span></h2>
+                <p>Enhancing your natural beauty with expert care and premium products.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> Rowhouse 8/72, Mahavir Nagar, Kandivali West, Mumbai 400067</p>
+                <p><i class="fas fa-phone"></i> +91 90298 91500</p>
+            </div>
+            <div class="footer-hours">
+                <h3>Opening Hours</h3>
+                <p>Mon: Closed</p>
+                <p>Tue - Sun: 10:45 AM - 7:00 PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dermashine Salon. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
